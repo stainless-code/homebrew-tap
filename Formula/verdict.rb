@@ -9,23 +9,23 @@ class Verdict < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/stainless-code/verdict/releases/download/v0.8.3/verdict_0.8.3_darwin_amd64.tar.gz"
-      sha256 "167df99b4bb741f24c69bbdb9dc9b5757f0ea4d373bc62bb533f1bb8162b3a43"
+      url "https://github.com/stainless-code/verdict/releases/download/v0.8.4/verdict_0.8.4_darwin_amd64.tar.gz"
+      sha256 "743bf0db3ffb284a0d3025fd4f6f7937b9e058ed6705b438be7d1dec867c5c94"
     end
     on_arm do
-      url "https://github.com/stainless-code/verdict/releases/download/v0.8.3/verdict_0.8.3_darwin_arm64.tar.gz"
-      sha256 "4e893fb18f9e68c0bd3454b932a919d6baad21d4fd472ecf3adfe52cf565a6a0"
+      url "https://github.com/stainless-code/verdict/releases/download/v0.8.4/verdict_0.8.4_darwin_arm64.tar.gz"
+      sha256 "e18fbe45c123a3d79713029c0884eebc012b32abc8cc4368bf7c64e5bfa28923"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/stainless-code/verdict/releases/download/v0.8.3/verdict_0.8.3_linux_amd64.tar.gz"
-      sha256 "064f4d6dfb01ca9cf977995c11b5e62dac322741413dbde097404b30efd69aec"
+      url "https://github.com/stainless-code/verdict/releases/download/v0.8.4/verdict_0.8.4_linux_amd64.tar.gz"
+      sha256 "8a2ac58175ced9f6fcd45b12e2a0c7f00b2a6f1b153e6704dfdf5912982853a7"
     end
     on_arm do
-      url "https://github.com/stainless-code/verdict/releases/download/v0.8.3/verdict_0.8.3_linux_arm64.tar.gz"
-      sha256 "2da9ee031af1e48d575d4ad48b23cf7086949f049804f58e7b4eecae726f3939"
+      url "https://github.com/stainless-code/verdict/releases/download/v0.8.4/verdict_0.8.4_linux_arm64.tar.gz"
+      sha256 "27679672e5549961f3541b0240afdd5495ddd4836db8883a9eb815ebb68db1e4"
     end
   end
 
