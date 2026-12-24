@@ -7,8 +7,8 @@ require "macho"
 class Codemap < Formula
   desc "Local codebase intelligence for AI agents"
   homepage "https://stainless-code.com/codemap"
-  url "https://registry.npmjs.org/@stainless-code/codemap/-/codemap-0.13.0.tgz"
-  sha256 "150d238d766bfc0d4f9fa2c6b53a33c614509af036cb4806480c98bba5d8fb18"
+  url "https://registry.npmjs.org/@stainless-code/codemap/-/codemap-0.13.1.tgz"
+  sha256 "488df15d6b6c1546f3d4da529ad36a2623f2fbd7eeee875f0250ca3c57239139"
   license "MIT"
 
   depends_on "python" => :build
